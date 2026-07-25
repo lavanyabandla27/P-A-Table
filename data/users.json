@@ -1,0 +1,10 @@
+[
+  {
+    "id": "user-admin-1",
+    "email": "admin@pandatable.com",
+    "passwordHash": "$2a$10$CvuKsgcj4sWupE10rMYY6.YttWyAOKH8hXyswM8bEY7yysWwOd/5e",
+    "role": "admin",
+    "profileId": "admin-1",
+    "createdAt": "2026-07-24T09:09:52.179Z"
+  }
+]

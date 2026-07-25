@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Caveat:wght@500;600&display=swap');
+@import "tailwindcss";
+
+@custom-variant light (&:where(.light, .light *));
+
+:root {
+  --luxury-bg: #0B0B0B;
+  --luxury-card: #111111;
+  --luxury-text: #FFFFFF;
+  --luxury-muted: #8B8B8B;
+  --luxury-border: rgba(200, 169, 106, 0.15);
+  --luxury-input: rgba(17, 17, 17, 0.8);
+  --luxury-input-border: rgba(255, 255, 255, 0.15);
+  --luxury-divider: rgba(255, 255, 255, 0.05);
+}
+
+.light {
+  --luxury-bg: #FAF9F6;
+  --luxury-card: #FFFFFF;
+  --luxury-text: #1C1A17;
+  --luxury-muted: #6B665F;
+  --luxury-border: rgba(200, 169, 106, 0.3);
+  --luxury-input: #FFFFFF;
+  --luxury-input-border: rgba(0, 0, 0, 0.15);
+  --luxury-divider: rgba(0, 0, 0, 0.08);
+}
+
+@theme {
+  --color-luxury-black: var(--luxury-bg);
+  --color-luxury-charcoal: var(--luxury-card);
+  --color-luxury-gold: #C8A96A;
+  --color-luxury-gold-hover: #e0be7d;
+  --color-luxury-muted: var(--luxury-muted);
+  
+  --font-playfair: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-cormorant: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-inter: "Jost", system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+/* Custom premium styling */
+@layer base {
+  body {
+    background-color: var(--color-luxury-black);
+    color: var(--luxury-text);
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-playfair);
+    letter-spacing: 0.03em;
+  }
+}
+
+/* Custom visual utilities */
+.glassmorphism {
+  background: rgba(17, 17, 17, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 169, 106, 0.15);
+}
+
+.glassmorphism-light {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gold-glow {
+  box-shadow: 0 0 15px rgba(200, 169, 106, 0.3);
+}
+
+.hover-gold-glow {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hover-gold-glow:hover {
+  box-shadow: 0 0 25px rgba(200, 169, 106, 0.55);
+  border-color: var(--color-luxury-gold);
+  transform: translateY(-2px);
+}
+
+/* Custom scrollbar for luxury aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8A96A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e0be7d;
+}
+
+/* Shimmer skeleton effect */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #111111 25%, #1d1d1d 50%, #111111 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Candle flame subtle flicker animation */
+@keyframes flicker {
+  0% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.9; }
+}
+
+.candle-flicker {
+  animation: flicker 2s infinite alternate;
+}
+
+/* Light Theme Overrides */
+.light body {
+  background-color: var(--luxury-bg);
+  color: var(--luxury-text);
+}
+
+.light .glassmorphism {
+  background: rgba(250, 249, 246, 0.75);
+  border: 1px solid rgba(200, 169, 106, 0.3);
+}
+
+.light .glassmorphism-light {
+  background: rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.light ::-webkit-scrollbar-track {
+  background: var(--luxury-bg);
+}
+
+.light .skeleton-shimmer {
+  background: linear-gradient(90deg, #eae8e2 25%, #f2f0ea 50%, #eae8e2 75%);
+}
+
+/* Override dark/white colors to avoid readability issues in light theme */
+.light .text-white {
+  color: var(--luxury-text) !important;
+}
+.light .text-white\/95 {
+  color: var(--luxury-text) !important;
+  opacity: 0.95;
+}
+.light .text-white\/90 {
+  color: var(--luxury-text) !important;
+  opacity: 0.9;
+}
+.light .text-white\/85 {
+  color: var(--luxury-text) !important;
+  opacity: 0.85;
+}
+.light .text-white\/80 {
+  color: var(--luxury-muted) !important;
+}
+.light .text-white\/70 {
+  color: var(--luxury-muted) !important;
+  opacity: 0.85;
+}
+.light .text-white\/50 {
+  color: var(--luxury-muted) !important;
+  opacity: 0.6;
+}
+.light .text-white\/10 {
+  color: var(--luxury-divider) !important;
+}
+.light .border-white\/5 {
+  border-color: var(--luxury-divider) !important;
+}
+.light .border-white\/10 {
+  border-color: var(--luxury-divider) !important;
+}
+.light .border-white\/15 {
+  border-color: var(--luxury-input-border) !important;
+}
+.light .border-white\/20 {
+  border-color: var(--luxury-border) !important;
+}
+.light .bg-white\/5 {
+  background-color: var(--luxury-divider) !important;
+}
+.light .bg-white\/10 {
+  background-color: var(--luxury-divider) !important;
+}
+
+/* Ensure buttons with text-luxury-black keep dark text color */
+.light .text-luxury-black {
+  color: #0B0B0B !important;
+}
+.light .hover\:text-luxury-black:hover {
+  color: #0B0B0B !important;
+}
+
+/* Gradient overrides for light mode */
+.light .from-luxury-black {
+  --tw-gradient-from: var(--luxury-bg) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(250, 249, 246, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .from-luxury-black\/90 {
+  --tw-gradient-from: rgba(250, 249, 246, 0.9) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(250, 249, 246, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .from-luxury-black\/60 {
+  --tw-gradient-from: rgba(250, 249, 246, 0.6) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(250, 249, 246, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .from-luxury-black\/35 {
+  --tw-gradient-from: rgba(250, 249, 246, 0.35) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(250, 249, 246, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .from-luxury-black\/20 {
+  --tw-gradient-from: rgba(250, 249, 246, 0.2) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(250, 249, 246, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .via-luxury-black\/90 {
+  --tw-gradient-via: rgba(250, 249, 246, 0.9) var(--tw-gradient-via-position) !important;
+}
+.light .via-luxury-black\/20 {
+  --tw-gradient-via: rgba(250, 249, 246, 0.2) var(--tw-gradient-via-position) !important;
+}
+.light .from-luxury-charcoal {
+  --tw-gradient-from: var(--luxury-card) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(255, 255, 255, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .from-zinc-950 {
+  --tw-gradient-from: var(--luxury-bg) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgba(250, 249, 246, 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.light .via-luxury-charcoal {
+  --tw-gradient-via: var(--luxury-card) var(--tw-gradient-via-position) !important;
+}
+.light .to-zinc-900 {
+  --tw-gradient-to: var(--luxury-bg) var(--tw-gradient-to-position) !important;
+}
+.light .text-white\/\[0\.01\] {
+  color: rgba(0, 0, 0, 0.01) !important;
+}
+
+/* Generic dashboard elements */
+.light .bg-zinc-900 {
+  background-color: var(--luxury-card) !important;
+}
+.light .bg-zinc-900\/60 {
+  background-color: var(--luxury-card) !important;
+  opacity: 0.85;
+}
+.light .bg-zinc-800 {
+  background-color: var(--luxury-card) !important;
+  border: 1px solid var(--luxury-border) !important;
+}
+.light .hover\:bg-zinc-800:hover {
+  background-color: var(--luxury-bg) !important;
+}
+.light .border-zinc-700 {
+  border-color: var(--luxury-input-border) !important;
+}
+.light .text-zinc-400 {
+  color: var(--luxury-muted) !important;
+}
+.light .text-zinc-500 {
+  color: var(--luxury-muted) !important;
+}
+.light .bg-luxury-charcoal\/80 {
+  background-color: var(--luxury-card) !important;
+}
+.light input::placeholder, .light textarea::placeholder {
+  color: var(--luxury-muted) !important;
+  opacity: 0.7;
+}
+

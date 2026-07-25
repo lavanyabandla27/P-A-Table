@@ -1,0 +1,105 @@
+[
+  {
+    "id": "menu-1",
+    "eventId": "event-1",
+    "course": "Amuse-Bouche",
+    "name": "Gilded Quail Egg",
+    "cuisine": "French Contemporary",
+    "description": "Soft-boiled quail egg wrapped in 24k gold leaf, served over a micro-nest of crispy leeks with a drop of white truffle oil.",
+    "ingredients": [
+      "Quail egg",
+      "24k gold leaf",
+      "Leeks",
+      "White truffle oil",
+      "Fleur de sel"
+    ],
+    "allergens": [
+      "Eggs"
+    ],
+    "chefNote": "Eat it in one bite to experience the release of warm truffle yolk combined with the crunch of gilded leeks.",
+    "dietType": [
+      "Gluten-Free"
+    ],
+    "imagePath": "/images/menu/quail_egg.jpg",
+    "available": true
+  },
+  {
+    "id": "menu-2",
+    "eventId": "event-1",
+    "course": "Appetizer",
+    "name": "Forest Floor Tartlet",
+    "cuisine": "Modern European",
+    "description": "Wild forest mushrooms sautéed in thyme butter, layered on a flaky charcoal pastry shell, topped with freshly shaved black truffles.",
+    "ingredients": [
+      "Wild mushrooms",
+      "Thyme",
+      "Butter",
+      "Charcoal pastry",
+      "Black truffle",
+      "Parmigiano-Reggiano"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "chefNote": "The charcoal tart shell reflects our dark, moody aesthetic while adding an earthy bitterness that cuts through the rich butter.",
+    "dietType": [
+      "Vegetarian"
+    ],
+    "imagePath": "/images/menu/mushroom_tart.jpg",
+    "available": true
+  },
+  {
+    "id": "menu-3",
+    "eventId": "event-1",
+    "course": "Main",
+    "name": "Wagyu Tenderloin in Gold Leaf",
+    "cuisine": "Fusion Luxury",
+    "description": "A5 Wagyu tenderloin pan-seared and wrapped in edible gold leaf, served with parsnip puree and a rich black truffle bordelaise sauce.",
+    "ingredients": [
+      "A5 Wagyu beef",
+      "Gold leaf",
+      "Parsnips",
+      "Beef bone broth",
+      "Black truffle",
+      "Red wine"
+    ],
+    "allergens": [
+      "Dairy",
+      "Sulphites"
+    ],
+    "chefNote": "We rest the Wagyu for exactly 8 minutes before wrapping to preserve the moisture and allow the gold foil to melt slightly onto the crust.",
+    "dietType": [
+      "Gluten-Free"
+    ],
+    "imagePath": "/images/menu/wagyu_gold.jpg",
+    "available": true
+  },
+  {
+    "id": "menu-4",
+    "eventId": "event-1",
+    "course": "Dessert",
+    "name": "The Golden Cocoon",
+    "cuisine": "Pastry Art",
+    "description": "A delicate white chocolate sphere filled with dark chocolate truffle mousse, gold-dusted honeycomb, and a warm caramel sauce pour-over.",
+    "ingredients": [
+      "White chocolate",
+      "Dark chocolate",
+      "Cream",
+      "Honeycomb",
+      "Gold dust",
+      "Caramel"
+    ],
+    "allergens": [
+      "Dairy",
+      "Soy"
+    ],
+    "chefNote": "Watch the outer white chocolate cocoon dissolve as we pour the warm salted caramel at your table.",
+    "dietType": [
+      "Vegetarian",
+      "Gluten-Free"
+    ],
+    "imagePath": "/images/menu/golden_cocoon.jpg",
+    "available": true
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "theme-1",
+    "name": "Truffle & Gold Aura",
+    "description": "An opulent journey focusing on winter black truffles, edible 24k gold leaf, and vintage wines. A dark, candlelit aesthetic designed for sensory indulgence.",
+    "colors": {
+      "primary": "#0B0B0B",
+      "gold": "#C8A96A"
+    },
+    "imagePath": "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800"
+  },
+  {
+    "id": "theme-2",
+    "name": "Midnight in Tokyo",
+    "description": "Modern Japanese Kaiseki fusion. Minimalism meets mastery with bluefin tuna, wagyu beef, and single-malt pairings, accompanied by contemporary ambient soundscapes.",
+    "colors": {
+      "primary": "#0F1219",
+      "gold": "#D4AF37"
+    },
+    "imagePath": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=800"
+  },
+  {
+    "id": "theme-3",
+    "name": "Renaissance Candlelight",
+    "description": "Step back into 16th-century Florence. Historic European culinary techniques, long slow-cooked wild game, and spiced meads served on heavy oak under soft amber light.",
+    "colors": {
+      "primary": "#1A0F0F",
+      "gold": "#E5C158"
+    },
+    "imagePath": "https://images.unsplash.com/photo-1615887023516-9b6bcd559e87?q=80&w=800"
+  }
+]

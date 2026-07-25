@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gal-1",
+    "imagePath": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800",
+    "caption": "The candlelit symmetry of our Truffle & Gold Assembly. Ten selected visionaries gather to spark dialogue, build connections, and exchange diverse ideas.",
+    "category": "connections",
+    "eventId": "event-1"
+  },
+  {
+    "id": "gal-2",
+    "imagePath": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=800",
+    "caption": "Chef admin describing the menu composition to our guests. Culinary craftsmanship meets storytelling, turning each dish into a narrative chapter.",
+    "category": "gastronomy",
+    "eventId": "event-1"
+  },
+  {
+    "id": "gal-3",
+    "imagePath": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800",
+    "caption": "Computer scientists, designers, and innovators conversing. Where emerging technologies, books, and entrepreneurship merge with the art of fine hospitality.",
+    "category": "innovation",
+    "eventId": "event-1"
+  },
+  {
+    "id": "gal-4",
+    "imagePath": "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=800",
+    "caption": "Thoughtful conversations and genuine respect for different perspectives. Creating lasting bonds that leave everyone with a fresh point of view.",
+    "category": "connections",
+    "eventId": "event-2"
+  },
+  {
+    "id": "gal-5",
+    "imagePath": "https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=800",
+    "caption": "A sensory journey of flavor details. Exceptional dining is about highlighting creativity, craftsmanship, and local organic ingredients.",
+    "category": "gastronomy",
+    "eventId": "event-2"
+  },
+  {
+    "id": "gal-6",
+    "imagePath": "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800",
+    "caption": "Exploring modern, clean design symmetries. Merging technology, problem-solving, and clean interfaces with high-end culinary hospitality.",
+    "category": "innovation",
+    "eventId": "event-2"
+  }
+]

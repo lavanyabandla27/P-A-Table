@@ -1,0 +1,26 @@
+[
+  {
+    "id": "test-1",
+    "name": "Evelyn Mercer",
+    "profession": "Art Curator & Critic",
+    "review": "The absolute peak of dining in the city. The secrecy, the detail, and the 10-seat limit make it feel like an elite club of culinary art. The gold-wrapped Wagyu is a masterpiece.",
+    "rating": 5,
+    "photo": "/images/testimonials/evelyn.jpg"
+  },
+  {
+    "id": "test-2",
+    "name": "Dr. Julian Vance",
+    "profession": "Neurosurgeon",
+    "review": "An unforgettable experience. The chef explained the story of each dish, and the wine pairings were divine. It transcends dining and becomes a sensory performance.",
+    "rating": 5,
+    "photo": "/images/testimonials/julian.jpg"
+  },
+  {
+    "id": "test-3",
+    "name": "Clara Sterling",
+    "profession": "Fashion Director",
+    "review": "P&A Table is not a restaurant. It is theater, intimacy, and gastronomy combined. The candlelit atmosphere creates an instant bond among the ten selected guests.",
+    "rating": 5,
+    "photo": "/images/testimonials/clara.jpg"
+  }
+]

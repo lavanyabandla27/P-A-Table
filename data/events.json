@@ -1,0 +1,28 @@
+[
+  {
+    "id": "event-1",
+    "title": "The Truffle & Gold Autumn Assembly",
+    "theme": "Truffle & Gold Aura",
+    "description": "Our flagship dining experience, highlighting the pairing of Italian white truffles and delicate gold leaf plating.",
+    "eventDate": "2026-10-15",
+    "startTime": "19:30",
+    "endTime": "22:30",
+    "venue": "The Gilded Chamber, Secret Location",
+    "capacity": 10,
+    "bookedSeats": 0,
+    "status": "scheduled"
+  },
+  {
+    "id": "event-2",
+    "title": "Midnight in Tokyo: Autumn Equinox",
+    "theme": "Midnight in Tokyo",
+    "description": "An exclusive 9-course Kaiseki dinner exploring clean, seasonal Japanese flavors and exceptional sakes.",
+    "eventDate": "2026-11-20",
+    "startTime": "20:00",
+    "endTime": "23:00",
+    "venue": "The Zen Atelier, Secret Location",
+    "capacity": 10,
+    "bookedSeats": 0,
+    "status": "scheduled"
+  }
+]
